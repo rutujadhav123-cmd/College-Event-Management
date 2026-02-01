@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "123623513806",
+    "project_id": "collegeeventmanagement-ba2f0",
+    "storage_bucket": "collegeeventmanagement-ba2f0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123623513806:android:5e8c7ad16c6b1bc6b9fa9f",
+        "android_client_info": {
+          "package_name": "com.igap.collegeevents"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZAPDas5wI09hMiFVIIdGL9kJMGOnu_7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

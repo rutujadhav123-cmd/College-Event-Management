@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.igap.collegeevents">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/e1"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/e1"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CollegeEvents"
+        tools:targetApi="31">
+        <activity
+            android:name=".Student.SubmitReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.RegisterAsAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.RegisterAsStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.ChooseRegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AdminProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.EditAdminProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.ViewUsersEventActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.ViewUsersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Student.EditStudentprofileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Student.StudentRegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Student.ViewEventActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Student.StudentProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Student.StudentDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AddEventActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
